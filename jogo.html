@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo: Classificador Digital</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-content game-container">
+        <h1 class="title">Classificador Digital</h1>
+        <p class="introduction">Arraste os arquivos para a pasta correta. Classifique 5 arquivos para vencer!</p>
+        
+        <div id="score-board">
+            Arquivos Classificados: <span id="score">0</span> / 5
+        </div>
+
+        <div class="game-area">
+            <div id="file-queue">
+                </div>
+
+            <div id="folder-targets">
+                <div class="folder" data-category="imagens">
+                    <span class="folder-name">📁 IMAGENS</span>
+                </div>
+                <div class="folder" data-category="documentos">
+                    <span class="folder-name">📁 DOCUMENTOS</span>
+                </div>
+                <div class="folder" data-category="trabalho">
+                    <span class="folder-name">📁 TRABALHO</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-buttons-group">
+            <button id="restart-button" class="nav-btn game-action-btn" style="display: none;">Jogar Novamente</button>
+            
+            <a href="index.html" class="nav-btn back-to-home-btn">Voltar à Introdução</a>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

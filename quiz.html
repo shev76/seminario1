@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Final de Gerenciamento de Arquivos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-content quiz-container">
+        <h1 class="title">Quiz: Teste seus Conhecimentos</h1>
+        <p class="introduction">Responda às perguntas e veja se você está pronto para ser um mestre da organização digital.</p>
+
+        <div id="quiz-box">
+            <div id="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question-text" class="section-title"></h2>
+            
+            <div id="answers-container" class="concept-container">
+                </div>
+
+            <div class="action-buttons-group quiz-controls">
+                <button id="next-btn" class="nav-btn" disabled>Próxima Pergunta</button>
+            </div>
+        </div>
+
+        <div id="results" class="topic-section" style="display: none;">
+            <h2 class="section-title">Resultados Finais</h2>
+            <p id="score-summary" class="introduction"></p>
+            <p id="feedback"></p>
+
+            <div class="action-buttons-group">
+                <button id="restart-quiz-btn" class="nav-btn">Refazer Quiz</button>
+                <a href="index.html" class="nav-btn back-to-home-btn">Voltar à Introdução</a>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
